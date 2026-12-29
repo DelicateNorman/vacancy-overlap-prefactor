@@ -1,0 +1,10 @@
+# Independent checks on the overlap argument
+
+The lattice script groups distances by parity and powers of two on the inside and outside. It applies a discrete Gaussian quadrature rule per group, with exact spacing two in the recurrence, then takes the Schur complement over odd sites. Treat its output as diagnostic only. The final test replaces this construction by signed, uncompressed projector kernels on 20 whole boxes. It checks the normalization and parity signs without assuming the Schur formula.
+
+* The remaining segment in the manuscript runs from 2B to d minus 2B inclusive, including d/2. Its even and odd counts are d/2 minus 2B plus one and d/2 minus 2B. The two width errors are O(1/B squared), while both exterior widths are exact. The interior mismatch of logarithmic cells is confined in the weighted estimate by integrability of r to the power minus 1/16. Off-center terms against the six special sites have row norm O(B to the power minus one half).
+* The reflection changes the sign of the cross term in the inverse correction. The cross-end value from the pole is positive and proportional to xy/T. Taking the two endpoint test signs opposite within each interval is necessary. The regular terms have exponential image errors under the specified weights.
+* The half-line Green kernel sends a weighted square-integrable input to its first moment plus an exponentially weighted square-integrable remainder. This validates the linear positive-part test on a putative arm with zero moment. The other arm need not have finite mass because the positive kernel permits Tonelli.
+* The singular reference determinant contributes 4 T squared divided by pi squared times exp of minus T/2. The two moment directions give 4 divided by pi to the fourth times T squared in the denominator of the correction. Multiplication by the square root of d contributes a further factor four after the exponential is canceled. The resulting factor is 64 divided by pi to the sixth.
+
+No unresolved issue found in the analytic argument checked on 29 December 2026.

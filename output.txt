@@ -1,0 +1,70 @@
+6 exact finite models passed, 18 mutations rejected
+50 5 determinant ratio minus one 0.02722666
+50 17 determinant ratio minus one 1.655975e-7
+50 41 determinant ratio minus one 6.251529e-18
+50 90 determinant ratio minus one 3.277605e-39
+48 inverse tests and 12 wrong cross-end signs rejected at 50 digits
+90 5 determinant ratio minus one 0.02722666
+90 17 determinant ratio minus one 1.655975e-7
+90 41 determinant ratio minus one 6.251529e-18
+90 90 determinant ratio minus one 3.277605e-39
+48 inverse tests and 12 wrong cross-end signs rejected at 90 digits
+d=   2  sqrt(d)*F   0.25703577  0.25703577
+d=   4  sqrt(d)*F   0.26753051  0.26753051
+d=   6  sqrt(d)*F   0.27071706  0.27071706
+d=   8  sqrt(d)*F   0.27221282  0.27221282
+d=  14  sqrt(d)*F   0.27402113  0.27402113
+d=  16  sqrt(d)*F   0.27430880  0.27430880
+d=  18  sqrt(d)*F   0.27452970  0.27452970
+d=  30  sqrt(d)*F   0.27521941  0.27521941
+d=  32  sqrt(d)*F   0.27528270  0.27528270
+d=  34  sqrt(d)*F   0.27533835  0.27533835
+d=  62  sqrt(d)*F   0.27573493  0.27573493
+d=  64  sqrt(d)*F   0.27574979  0.27574978
+d=  66  sqrt(d)*F   0.27576373  0.27576373
+d= 126  sqrt(d)*F   0.27597462  0.27597462
+d= 128  sqrt(d)*F   0.27597822  0.27597822
+d= 130  sqrt(d)*F   0.27598171  0.27598171
+d= 256  sqrt(d)*F   0.27609115  0.27609114
+d= 512  sqrt(d)*F   0.27614729  0.27614728
+d=1024  sqrt(d)*F   0.27617529  0.27617527
+9 finite sections signs and paired determinants
+72 direct series versus image kernels 7.1217e-66
+T 12 ratio to target 1.000024577075923241132572027341438587528
+T 24 ratio to target 1.000000000151005381779714894562674807431
+T 48 ratio to target 1.000000000000000000005700656330963740425
+T 96 ratio to target 1.0
+finite regularized identity 1.21214246796379 1.2121424679637904 total controls 50
+2 scaled 0.257035784418 delta 1.5495e-07 unscaled 0.18175174617
+4 scaled 0.267530520156 delta 1.8849e-07 unscaled 0.13376526008
+6 scaled 0.270717071632 delta 2.0665e-07 unscaled 0.11051978169
+8 scaled 0.272212839291 delta 2.1903e-07 unscaled 0.096241772294
+16 scaled 0.27430881957 delta 2.4765e-07 unscaled 0.068577204892
+18 scaled 0.274529716133 delta 2.524e-07 unscaled 0.064707274638
+30 scaled 0.275219424313 delta 2.7269e-07 unscaled 0.05024796232
+32 scaled 0.275282718865 delta 2.7523e-07 unscaled 0.048663569313
+48 scaled 0.275595613406 delta 2.9109e-07 unscaled 0.039778800397
+62 scaled 0.275734948989 delta 3.0104e-07 unscaled 0.03501837354
+64 scaled 0.275749804496 delta 3.0227e-07 unscaled 0.034468725562
+66 scaled 0.275763746711 delta 3.0346e-07 unscaled 0.033944170741
+128 scaled 0.275978239988 delta 3.2903e-07 unscaled 0.024393260619
+256 scaled 0.276091165688 delta 3.5566e-07 unscaled 0.017255697855
+512 scaled 0.276147304326 delta 3.8222e-07 unscaled 0.012204101968
+1024 scaled 0.27617529303 delta 4.0875e-07 unscaled 0.0086304779072
+2048 scaled 0.276189267863 delta 4.3526e-07 unscaled 0.0061029782561
+4096 scaled 0.276196251058 delta 4.6176e-07 unscaled 0.0043155664228
+16384 scaled 0.276201488429 delta 5.1475e-07 unscaled 0.0021578241283
+65536 scaled 0.276202800121 delta 5.6773e-07 unscaled 0.001078917188
+262144 scaled 0.276203130675 delta 6.2072e-07 unscaled 0.0005394592396
+1048576 scaled 0.276203215961 delta 6.7371e-07 unscaled 0.00026972970309
+2 11 nodes radius 2^32 d 0.257035774128 order delta 9.57e-14 cutoff delta 1.21e-10
+4 11 nodes radius 2^32 d 0.267530507639 order delta 1.91e-13 cutoff delta 1.47e-10
+8 11 nodes radius 2^32 d 0.272212824746 order delta 3.35e-13 cutoff delta 1.71e-10
+34 11 nodes radius 2^32 d 0.275338351334 order delta 7.95e-13 cutoff delta 2.17e-10
+64 11 nodes radius 2^32 d 0.275749784424 order delta 1.07e-12 cutoff delta 2.36e-10
+256 11 nodes radius 2^32 d 0.27609114207 order delta 2.22e-12 cutoff delta 2.78e-10
+1024 11 nodes radius 2^32 d 0.276175265887 order delta 3.91e-12 cutoff delta 3.19e-10
+16384 11 nodes radius 2^32 d 0.276201454247 order delta 8.39e-12 cutoff delta 4.02e-10
+262144 11 nodes radius 2^32 d 0.276203089456 order delta 1.42e-11 cutoff delta 4.85e-10
+1048576 11 nodes radius 2^32 d 0.276203171224 order delta 1.85e-11 cutoff delta 5.26e-10
+20 direct boxes passed
